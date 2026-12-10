@@ -1,0 +1,662 @@
+/* =========================================
+   EPHREM HAFTAY - LUXURY PORTFOLIO THEME
+   CHARCOAL | CHAMPAGNE GOLD | IVORY
+========================================= */
+
+:root {
+    --black: #202020;
+    --black-light: #343434;
+    --gold: #C6A15B;
+    --gold-light: #E5D6B8;
+    --ivory: #F5EBD8;
+    --taupe: #B8A99A;
+    --white: #FFFFFF;
+
+    --background: #F5EBD8;
+    --section-alt: #EDE3D3;
+    --card-bg: #FFFFFF;
+    --text: #343434;
+    --heading: #202020;
+    --muted: #756B60;
+    --border: #DED2BF;
+    --field-bg: #FFFFFF;
+}
+
+/* =========================================
+   GENERAL STYLING
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+p {
+    line-height: 1.8;
+}
+
+img {
+    height: 300;
+    width: 300;
+    max-width: 50%;
+}
+
+section {
+    padding: 75px 7%;
+    background: var(--background);
+    color: var(--text);
+}
+
+section:nth-of-type(even) {
+    background: var(--section-alt);
+}
+
+section h2 {
+    color: var(--heading);
+    font-weight: bold;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+h1, h3, h4, h5 {
+    color: var(--heading);
+}
+
+/* =========================================
+   NAVIGATION BAR
+========================================= */
+
+.navbar {
+    background: var(--black) !important;
+    padding: 16px 5%;
+    border-bottom: 2px solid var(--gold);
+}
+
+.navbar .navbar-brand {
+    color: var(--gold) !important;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.navbar .nav-link {
+    color: var(--ivory) !important;
+    font-weight: 600;
+    padding: 9px 14px;
+    margin-left: 7px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: var(--gold) !important;
+    background: rgba(198, 161, 91, 0.12);
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   HERO SECTION - NEW DESIGN
+========================================= */
+
+#home,
+.hero,
+.hero-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 80% 35%,
+            rgba(198, 161, 91, 0.18),
+            transparent 35%
+        ),
+        linear-gradient(
+            120deg,
+            #5B554D 0%,
+            #777064 50%,
+            #514B44 100%
+        ) !important;
+
+    color: var(--white);
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 90px 7%;
+}
+
+/* Soft decorative glow */
+
+#home::before,
+.hero::before,
+.hero-section::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    background: rgba(229, 214, 184, 0.08);
+    filter: blur(70px);
+    top: -100px;
+    left: -100px;
+    z-index: -1;
+    pointer-events: none;
+}
+
+#home h1,
+.hero h1,
+.hero-section h1 {
+    color: #FFFFFF;
+    font-size: clamp(2.4rem, 5vw, 3.5rem);
+    font-weight: bold;
+    letter-spacing: 1px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+#home h1 span,
+.hero h1 span,
+.hero-section h1 span {
+    color: #E5C58A;
+}
+
+#home h3,
+.hero h3,
+.hero-section h3 {
+    color: #E5C58A !important;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+#home p,
+.hero p,
+.hero-section p {
+    color: #F0EAE0;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+/* Profile image */
+
+.profile-img {
+    border: 5px solid rgba(229, 197, 138, 0.9);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 10px rgba(229, 214, 184, 0.08),
+        0 15px 40px rgba(0, 0, 0, 0.25);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.profile-img:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow:
+        0 0 0 14px rgba(229, 214, 184, 0.1),
+        0 20px 45px rgba(0, 0, 0, 0.3);
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+.btn-primary,
+button,
+input[type="submit"] {
+    background: var(--gold) !important;
+    color: var(--black) !important;
+    border: 2px solid var(--gold) !important;
+    border-radius: 6px;
+    padding: 11px 24px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: 0.3s ease;
+}
+
+.btn-primary:hover,
+button:hover,
+input[type="submit"]:hover {
+    background: transparent !important;
+    color: var(--gold) !important;
+    border-color: var(--gold) !important;
+}
+
+/* Theme toggle */
+
+.theme-toggle {
+    background: var(--gold) !important;
+    color: var(--black) !important;
+    border: 2px solid var(--gold) !important;
+    border-radius: 6px;
+    padding: 9px 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.theme-toggle:hover {
+    background: var(--gold-light) !important;
+    color: var(--black) !important;
+}
+
+/* Hero buttons */
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn-contact {
+    background: transparent !important;
+    color: #E5C58A !important;
+    border: 2px solid #E5C58A !important;
+    border-radius: 6px;
+    padding: 11px 24px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.btn-contact:hover {
+    background: #E5C58A !important;
+    color: #202020 !important;
+}
+
+/* =========================================
+   PROJECT CARDS
+========================================= */
+
+.card {
+    background: var(--card-bg) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--border) !important;
+    border-top: 4px solid var(--gold) !important;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 5px 18px rgba(32, 32, 32, 0.08);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(32, 32, 32, 0.15);
+}
+
+.card h3,
+.card h5,
+.card-title {
+    color: var(--heading) !important;
+}
+
+.card p,
+.card-text {
+    color: var(--muted) !important;
+}
+
+/* Equal project cards */
+
+#projects .row {
+    display: flex;
+    align-items: stretch;
+}
+
+#projects .col-md-4 {
+    display: flex;
+}
+
+#projects .card {
+    width: 100%;
+    height: 100%;
+}
+
+/* =========================================
+   SKILLS & PROGRESS BARS
+========================================= */
+
+.progress {
+    height: 17px !important;
+    background: #DED2BF !important;
+    border-radius: 20px !important;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.progress .progress-bar {
+    border-radius: 20px !important;
+    font-size: 12px;
+    font-weight: bold;
+    transition: width 1s ease;
+}
+
+.progress .progress-bar.bg-primary {
+    background: #C6A15B !important;
+    color: #202020 !important;
+}
+
+.progress .progress-bar.bg-success {
+    background: #4385B5 !important;
+    color: #FFFFFF !important;
+}
+
+.progress .progress-bar.bg-info {
+    background: #9170B5 !important;
+    color: #FFFFFF !important;
+}
+
+.progress .progress-bar.bg-warning {
+    background: #E5B94E !important;
+    color: #202020 !important;
+}
+
+.progress .progress-bar.bg-danger {
+    background: #D97968 !important;
+    color: #FFFFFF !important;
+}
+
+.progress .progress-bar.bg-dark {
+    background: #398F83 !important;
+    color: #FFFFFF !important;
+}
+
+#skills h6 {
+    color: var(--heading);
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.badge {
+    background: var(--black) !important;
+    color: var(--gold) !important;
+}
+
+/* =========================================
+   CONTACT SECTION
+========================================= */
+
+#contact {
+    background: var(--section-alt) !important;
+}
+
+input,
+textarea,
+select {
+    background: var(--field-bg) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 6px;
+    padding: 12px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: var(--gold) !important;
+    box-shadow: 0 0 0 3px rgba(198, 161, 91, 0.2) !important;
+    outline: none;
+}
+
+/* =========================================
+   LINKS
+========================================= */
+
+a {
+    color: #96733B;
+    transition: 0.3s ease;
+}
+
+a:hover {
+    color: var(--black);
+}
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    background: var(--black) !important;
+    color: var(--white);
+    border-top: 3px solid var(--gold);
+    padding: 30px;
+}
+
+footer p {
+    color: #E5DED2;
+}
+
+footer a {
+    color: var(--gold);
+}
+
+footer a:hover {
+    color: var(--gold-light);
+}
+
+/* =========================================
+   DARK MODE
+========================================= */
+
+body.dark-mode {
+    --background: #242424;
+    --section-alt: #2D2D2D;
+    --card-bg: #363636;
+    --text: #EAE3D8;
+    --heading: #E5D6B8;
+    --muted: #D0C5B7;
+    --border: #514A40;
+    --field-bg: #363636;
+}
+
+/* Dark sections */
+
+body.dark-mode section,
+body.dark-mode section:nth-of-type(even) {
+    background: var(--background) !important;
+    color: var(--text) !important;
+}
+
+body.dark-mode section h2,
+body.dark-mode h1,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode #skills h6 {
+    color: var(--heading);
+}
+
+/* Dark hero */
+
+body.dark-mode #home,
+body.dark-mode .hero,
+body.dark-mode .hero-section {
+    background:
+        radial-gradient(
+            circle at 80% 35%,
+            rgba(198, 161, 91, 0.12),
+            transparent 35%
+        ),
+        linear-gradient(
+            120deg,
+            #292722,
+            #403A32,
+            #292722
+        ) !important;
+}
+
+body.dark-mode #home h1,
+body.dark-mode .hero h1,
+body.dark-mode .hero-section h1 {
+    color: #FFFFFF;
+}
+
+body.dark-mode #home p,
+body.dark-mode .hero p,
+body.dark-mode .hero-section p {
+    color: #EAE3D8;
+}
+
+/* Dark cards */
+
+body.dark-mode .card {
+    background: var(--card-bg) !important;
+    color: var(--text) !important;
+    border-color: var(--border) !important;
+    border-top-color: var(--gold) !important;
+}
+
+body.dark-mode .card h3,
+body.dark-mode .card h5,
+body.dark-mode .card-title {
+    color: var(--gold-light) !important;
+}
+
+body.dark-mode .card p,
+body.dark-mode .card-text {
+    color: var(--muted) !important;
+}
+
+/* Dark contact */
+
+body.dark-mode #contact {
+    background: var(--section-alt) !important;
+}
+
+/* Dark forms */
+
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+    background: var(--field-bg) !important;
+    color: #FFFFFF !important;
+    border-color: var(--border) !important;
+}
+
+/* Dark progress */
+
+body.dark-mode .progress {
+    background: #514A40 !important;
+}
+
+/* Dark muted text */
+
+body.dark-mode .text-muted {
+    color: #D0C5B7 !important;
+}
+
+/* =========================================
+   LUXURY NAVIGATION COLORS
+========================================= */
+
+.navbar .navbar-nav .nav-item:nth-child(1) .nav-link {
+    color: #E5D6B8 !important;
+}
+
+.navbar .navbar-nav .nav-item:nth-child(2) .nav-link {
+    color: #C6A15B !important;
+}
+
+.navbar .navbar-nav .nav-item:nth-child(3) .nav-link {
+    color: #A8C7C5 !important;
+}
+
+.navbar .navbar-nav .nav-item:nth-child(4) .nav-link {
+    color: #D6B5DC !important;
+}
+
+.navbar .navbar-nav .nav-item:nth-child(5) .nav-link {
+    color: #E6A98D !important;
+}
+
+/* EH Logo */
+
+.logo-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-mark {
+    width: 42px;
+    height: 42px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #C6A15B;
+    border-radius: 8px;
+    color: #C6A15B;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+.logo-name {
+    color: #E5D6B8;
+    font-size: 21px;
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 768px) {
+
+    section {
+        padding: 50px 20px;
+    }
+
+    #home,
+    .hero,
+    .hero-section {
+        min-height: auto;
+        padding: 70px 20px;
+        text-align: center;
+    }
+
+    #home h1,
+    .hero h1,
+    .hero-section h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .profile-img {
+        margin-top: 25px;
+        max-width: 250px;
+    }
+
+    .navbar {
+        padding: 12px 15px;
+    }
+    .navbar .nav-link {
+        margin-left: 0;
+        padding: 10px;
+    }
+
+    .theme-toggle {
+        margin-top: 10px;
+    }
+}
+.profile-img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border: 5px solid rgba(229, 197, 138, 0.9);
+    border-radius: 50%;
+}
+@media (max-width: 768px) {
+    .profile-img {
+        width: 300px;
+        height: 300px;
+    }
+}

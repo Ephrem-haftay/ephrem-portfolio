@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ephrem Haftay | Personal Portfolio</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- 1. Navigation Bar (Header) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <!-- Brand Identity -->
+            <a class="navbar-brand fw-bold logo-brand" href="#home">
+                <span class="logo-mark">EH</span>
+                <span class="logo-name">Ephrem Haftay</span>
+            </a>
+
+            <!-- Mobile Hamburger Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+                <button id="themeToggle" class="theme-toggle ms-lg-3" type="button" aria-pressed="false">
+                    🌙 Dark Mode
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Website sections will be added here -->
+    <!-- 2. Hero Section (Home) -->
+    <section id="home" class="hero-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- Introduction -->
+                <div class="col-md-6 text-center text-md-start">
+                    <h1 class="display-4 fw-bold">
+                        Hello, I'm Ephrem Haftay
+                    </h1>
+
+                    <h3 class="text-primary">
+                        Information Systems Student
+                    </h3>
+
+                    <p class="lead mt-3">
+                        Welcome to my personal portfolio website.
+                        I am passionate about technology, web development,
+                        and creating innovative digital solutions.
+                    </p>
+
+                    <!-- Call to Action Button -->
+                    <div class="hero-buttons mt-4">
+
+                        <a href="#projects" class="btn btn-primary btn-lg">
+                            View My Projects
+                        </a>
+
+                        <a href="#contact" class="btn btn-contact btn-lg">
+                            Contact Me
+                        </a>
+
+                    </div>
+                </div>
+
+                <!-- Profile Photo -->
+                <div class="col-md-6 text-center mt-4 mt-md-0">
+                    <img src="images/profile.jpg" alt="Profile photo of Ephrem Haftay"
+                        class="img-fluid rounded-circle profile-img">
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- 3. About Me Section -->
+    <section id="about" class="about-section py-5 bg-light">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">About Me</h2>
+                <p class="text-muted">Get to know me</p>
+            </div>
+
+            <div class="row align-items-center">
+
+                <!-- Personal Biography -->
+                <div class="col-md-8">
+                    <h3>Hello! I'm Ephrem Haftay</h3>
+
+                    <p>
+                        I am an Information Systems student with a strong
+                        interest in technology and web development.
+                        I enjoy learning how websites and computer systems
+                        work and how they can solve real-world problems.
+                    </p>
+
+                    <p>
+                        My technical interests include HTML, CSS,
+                        Bootstrap, JavaScript, and software development.
+                        I am continuously improving my programming skills
+                        through academic assignments and personal projects.
+                    </p>
+
+                    <p>
+                        My career goal is to become a skilled web developer
+                        and Information Systems professional who creates
+                        useful, innovative, and user-friendly applications.
+                    </p>
+                </div>
+
+                <!-- Supporting Details -->
+                <div class="col-md-4">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+
+                            <h5 class="card-title fw-bold">
+                                Personal Details
+                            </h5>
+
+                            <p><strong>Name:</strong> Ephrem Haftay</p>
+
+                            <p><strong>Program:</strong> Information Systems</p>
+
+                            <p><strong>Interest:</strong> Web Development</p>
+
+                            <p><strong>Goal:</strong> Become a Web Developer</p>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- Technical Skills with Progress Bars -->
+    <div class="text-center mb-5">
+        <h2 class="fw-bold">My Skills</h2>
+        <p class="text-muted">
+            My technical skills and learning progress
+        </p>
+    </div>
+
+    <div class="row">
+
+        <!-- HTML5 -->
+        <div class="col-md-6 mb-4">
+            <h6>HTML5</h6>
+            <div class="progress">
+                <div class="progress-bar bg-primary" role="progressbar" style="width: 85%;" aria-valuenow="85"
+                    aria-valuemin="0" aria-valuemax="100">
+                    85%
+                </div>
+            </div>
+        </div>
+
+        <!-- CSS3 -->
+        <div class="col-md-6 mb-4">
+            <h6>CSS3</h6>
+            <div class="progress">
+                <div class="progress-bar bg-success" role="progressbar" style="width: 75%;" aria-valuenow="75"
+                    aria-valuemin="0" aria-valuemax="100">
+                    75%
+                </div>
+            </div>
+        </div>
+
+        <!-- Bootstrap 5 -->
+        <div class="col-md-6 mb-4">
+            <h6>Bootstrap 5</h6>
+            <div class="progress">
+                <div class="progress-bar bg-info" role="progressbar" style="width: 70%;" aria-valuenow="70"
+                    aria-valuemin="0" aria-valuemax="100">
+                    70%
+                </div>
+            </div>
+        </div>
+
+        <!-- JavaScript -->
+        <div class="col-md-6 mb-4">
+            <h6>JavaScript</h6>
+            <div class="progress">
+                <div class="progress-bar bg-warning text-dark" role="progressbar" style="width: 60%;" aria-valuenow="60"
+                    aria-valuemin="0" aria-valuemax="100">
+                    60%
+                </div>
+            </div>
+        </div>
+
+        <!-- C++ -->
+        <div class="col-md-6 mb-4">
+            <h6>C++</h6>
+            <div class="progress">
+                <div class="progress-bar bg-danger" role="progressbar" style="width: 65%;" aria-valuenow="65"
+                    aria-valuemin="0" aria-valuemax="100">
+                    65%
+                </div>
+            </div>
+        </div>
+
+        <!-- Java -->
+        <div class="col-md-6 mb-4">
+            <h6>Java</h6>
+            <div class="progress">
+                <div class="progress-bar bg-dark" role="progressbar" style="width: 55%;" aria-valuenow="55"
+                    aria-valuemin="0" aria-valuemax="100">
+                    55%
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <!-- Projects Section -->
+    <section id="projects" class="container py-5">
+
+        <h2 class="text-center mb-4">My Projects</h2>
+
+        <div class="row">
+            <!-- Portfolio Website Project -->
+            <div class="col-md-4 mb-4">
+
+                <div class="card h-100">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Personal Portfolio Website
+                        </h5>
+
+                        <p class="card-text">
+                            A personal portfolio website designed to
+                            showcase my skills, projects, education
+                            and contact information.
+                        </p>
+
+                        <p>
+                            <strong>Technologies:</strong>
+                            HTML, CSS, JavaScript, Bootstrap
+                        </p>
+
+                        <a href="#home" class="btn btn-primary">
+                            View Portfolio
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Calculator Project -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">Calculator</h5>
+                        <p class="card-text">
+                            A functional calculator built using HTML,
+                            CSS, and JavaScript. It performs basic
+                            mathematical operations.
+                        </p>
+                        <p class="text-muted">
+                            <strong>Technologies:</strong> HTML5, CSS3, JavaScript
+                        </p>
+                        <a href="projects/Calculator/html/index.html" class="btn btn-primary" target="_blank">
+                            View Project
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Student Registration Form Project -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">Student Registration Form</h5>
+                        <p class="card-text">
+                            A student registration form built using
+                            HTML, CSS, and JavaScript with input
+                            validation and feedback messages.
+                        </p>
+                        <p class="text-muted">
+                            <strong>Technologies:</strong> HTML5, CSS3, JavaScript
+                        </p>
+                        <a href="./projects/Student_Registration_Form/html/index.html" class="btn btn-primary"
+                            target="_blank">
+                            View Project
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- Contact Section -->
+    <section id="contact" class="container py-5">
+
+        <h2 class="text-center mb-4">Contact Me</h2>
+
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+
+                <form id="contactForm">
+
+                    <!-- Full Name -->
+                    <div class="mb-3">
+                        <label for="fullName" class="form-label">
+                            Full Name
+                        </label>
+                        <input type="text" class="form-control" id="fullName" placeholder="Enter your full name">
+                    </div>
+
+                    <!-- Email Address -->
+                    <div class="mb-3">
+                        <label for="email" class="form-label">
+                            Email Address
+                        </label>
+                        <input type="email" class="form-control" id="email" placeholder="Enter your email">
+                    </div>
+
+                    <!-- Message -->
+                    <div class="mb-3">
+                        <label for="message" class="form-label">
+                            Message
+                        </label>
+                        <textarea class="form-control" id="message" rows="5"
+                            placeholder="Write your message"></textarea>
+                    </div>
+
+                    <!-- Feedback -->
+                    <p id="formFeedback"></p>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="btn btn-primary">
+                        Submit
+                    </button>
+
+                </form>
+
+            </div>
+        </div>
+
+    </section>
+    <!-- Footer Section -->
+    <footer class="bg-dark text-white text-center py-4">
+
+        <div class="container">
+
+            <h5>Contact Information</h5>
+
+            <p>
+                Email:
+                <a href="mailto:ephremhaftay9@gmail.com" class="text-white">
+                    ephremhaftay9@gmail.com
+                </a>
+            </p>
+
+            <p>
+                <a href="YOUR_GITHUB_LINK" target="_blank" class="text-white me-3">
+                    GitHub
+                </a>
+
+                <a href="YOUR_LINKEDIN_LINK" target="_blank" class="text-white">
+                    LinkedIn
+                </a>
+            </p>
+
+            <a href="#home" class="btn btn-outline-light btn-sm">
+                Back to Top
+            </a>
+
+            <hr>
+
+            <p class="mb-0">
+                &copy; <span id="currentYear"></span>
+                Ephrem Haftay. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+    <!-- Bootstrap 5 JavaScript Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
