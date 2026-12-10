@@ -660,3 +660,6 @@ body.dark-mode .text-muted {
         height: 300px;
     }
 }
+#about {
+    background-color: #FFF0E0;
+}
